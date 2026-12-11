@@ -1,0 +1,15 @@
+{
+  "name": "nice-work",
+  "owner": {
+    "name": "Nice Work",
+    "url": "https://niceworkjobs.com"
+  },
+  "plugins": [
+    {
+      "name": "nice-work",
+      "source": "./",
+      "description": "Nice Work in Claude: writing-voice, interview thank-you and job-search skills, plus the Nice Work connector so Claude can read your profile, proof bank, applications and interviews.",
+      "version": "1.0.0"
+    }
+  ]
+}

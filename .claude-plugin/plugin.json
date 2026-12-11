@@ -1,0 +1,19 @@
+{
+  "name": "nice-work",
+  "version": "1.0.0",
+  "description": "Nice Work in Claude: writing-voice, interview thank-you and job-search skills, plus the Nice Work connector so Claude can read your profile, proof bank, applications and interviews.",
+  "author": {
+    "name": "Nice Work",
+    "url": "https://niceworkjobs.com"
+  },
+  "homepage": "https://niceworkjobs.com",
+  "repository": "https://github.com/mikegrowsgreens/nice-work-claude",
+  "license": "MIT",
+  "keywords": [
+    "job-search",
+    "interviews",
+    "thank-you",
+    "resume",
+    "cover-letter"
+  ]
+}
