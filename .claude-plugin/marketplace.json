@@ -4,6 +4,7 @@
     "name": "Nice Work",
     "url": "https://niceworkjobs.com"
   },
+  "description": "The Nice Work plugin for Claude: job-search writing skills and the Nice Work connector.",
   "plugins": [
     {
       "name": "nice-work",

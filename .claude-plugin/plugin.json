@@ -9,6 +9,7 @@
   "homepage": "https://niceworkjobs.com",
   "repository": "https://github.com/mikegrowsgreens/nice-work-claude",
   "license": "MIT",
+  "privacyPolicyUrl": "https://niceworkjobs.com/privacy",
   "keywords": [
     "job-search",
     "interviews",

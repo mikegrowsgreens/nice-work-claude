@@ -26,3 +26,5 @@ you sign in to Nice Work and choose what Claude may read. Pay floor and private 
 tick them. Disconnect any time from Settings → Claude in Nice Work.
 
 Without the connector the skills still work: Claude asks you for the details instead.
+
+Privacy: https://niceworkjobs.com/privacy
